@@ -33,16 +33,44 @@ void divisor_count() {
     (void)count;
 }
 
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int verdant_spruce();
-extern "C" void lunar_summit();
-extern "C" void mellow_maple();
+extern "C" void clever_kite();
+extern "C" void swift_signal();
+extern "C" void quiet_kite();
+extern "C" void noble_thicket();
 
 int main() {
     count_bits();
     integer_power();
     text_length();
     divisor_count();
-    lunar_summit();
-    mellow_maple();
+    reverse_digits();
+    least_multiple();
+    clever_kite();
+    swift_signal();
+    quiet_kite();
+    noble_thicket();
     return verdant_spruce();
 }
